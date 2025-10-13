@@ -1,0 +1,6 @@
+[28-Aug-2025 17:54:11 UTC] PHP Warning:  Undefined array key "id" in /home/nettoyagecasabla/societe-demenagement-casablanca.com/php/newsletter-subscribe.php on line 34
+[28-Aug-2025 17:54:11 UTC] PHP Warning:  Undefined array key "twitter_screen_name" in /home/nettoyagecasabla/societe-demenagement-casablanca.com/php/twitter-feed.php on line 19
+[28-Aug-2025 17:54:11 UTC] PHP Warning:  Undefined array key "icon_color" in /home/nettoyagecasabla/societe-demenagement-casablanca.com/php/twitter-feed.php on line 21
+[28-Aug-2025 17:54:11 UTC] PHP Deprecated:  Creation of dynamic property tmhOAuth::$buffer is deprecated in /home/nettoyagecasabla/societe-demenagement-casablanca.com/php/tweet-php/lib/tmhOAuth/tmhOAuth.php on line 26
+[28-Aug-2025 17:54:11 UTC] PHP Deprecated:  Creation of dynamic property tmhOAuth::$config is deprecated in /home/nettoyagecasabla/societe-demenagement-casablanca.com/php/tweet-php/lib/tmhOAuth/tmhOAuth.php on line 34
+[28-Aug-2025 17:54:11 UTC] PHP Deprecated:  Creation of dynamic property tmhOAuth::$request_settings is deprecated in /home/nettoyagecasabla/societe-demenagement-casablanca.com/php/tweet-php/lib/tmhOAuth/tmhOAuth.php on line 93
